@@ -1,0 +1,6 @@
+{
+  "name": "Campus Compass",
+  "description": "Discover engineering institutions, compare options side-by-side, predict college matching, and track applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

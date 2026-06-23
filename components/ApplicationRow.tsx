@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
-import { Application } from '@/types';
+import { Application } from '../types';
 import { FileText, Clock, AlertCircle, CheckCircle, Trash, Check, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 

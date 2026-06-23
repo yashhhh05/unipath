@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import { College } from '@/types';
+import { College } from '../types';
 import { Star, MapPin } from 'lucide-react';
 
 interface SavedCollegeMiniCardProps {

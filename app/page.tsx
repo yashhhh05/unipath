@@ -1,15 +1,15 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
-import Header from '@/components/Header';
-import DiscoverView from '@/components/DiscoverView';
-import DetailView from '@/components/CollegeDetailView';
-import CompareView from '@/components/CollegeCompareView';
-import PredictorView from '@/components/PredictorView';
-import PortalView from '@/components/PortalView';
+import Header from '../components/Header';
+import DiscoverView from '../components/DiscoverView';
+import DetailView from '../components/CollegeDetailView';
+import CompareView from '../components/CollegeCompareView';
+import PredictorView from '../components/PredictorView';
+import PortalView from '../components/PortalView';
 
-import { College, Application } from '@/types';
-import { COLLEGES_DATA, INITIAL_APPLICATIONS } from '@/data';
+import { College, Application } from '../types';
+import { COLLEGES_DATA, INITIAL_APPLICATIONS } from '../data';
 import { Compass, ArrowRightLeft, Sparkles, User, RefreshCw } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 

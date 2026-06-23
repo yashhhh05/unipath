@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import { College } from '@/types';
+import { College } from '../types';
 import { Award, Star, Plus, MapPin, Check } from 'lucide-react';
 import { motion } from 'motion/react';
 

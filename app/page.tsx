@@ -3,8 +3,8 @@
 import React, { useState, useEffect } from 'react';
 import Header from '@/components/Header';
 import DiscoverView from '@/components/DiscoverView';
-import DetailView from '@/components/DetailView';
-import CompareView from '@/components/CompareView';
+import DetailView from '@/components/CollegeDetailView';
+import CompareView from '@/components/CollegeCompareView';
 import PredictorView from '@/components/PredictorView';
 import PortalView from '@/components/PortalView';
 
